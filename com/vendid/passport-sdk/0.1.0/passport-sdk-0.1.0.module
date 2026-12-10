@@ -1,0 +1,215 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.vendid",
+    "module": "passport-sdk",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jmrtd",
+          "module": "jmrtd",
+          "version": {
+            "requires": "0.7.42"
+          }
+        },
+        {
+          "group": "net.sf.scuba",
+          "module": "scuba-sc-android",
+          "version": {
+            "requires": "0.0.24"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "passport-sdk-0.1.0.aar",
+          "url": "passport-sdk-0.1.0.aar",
+          "size": 849679,
+          "sha512": "9f6c21c4730f3a1469133cea9b727cbb432c0fe411472f9dbdc773f6346af78c41cdb5f6ede72a8816e26a843ffc063a71a6051832e935ec51685269a4cfba23",
+          "sha256": "219a48e7693208d98f17829b60e118a50d37694ffe332383423b55ea8f6a2f86",
+          "sha1": "c738a6672bd3ccc0124e1d3fc763a78aa7d780e4",
+          "md5": "611689ada8c2637d9ca3ad54f09738e1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.bouncycastle",
+          "module": "bcprov-jdk18on",
+          "version": {
+            "requires": "1.78"
+          }
+        },
+        {
+          "group": "org.bouncycastle",
+          "module": "bcpkix-jdk18on",
+          "version": {
+            "requires": "1.78"
+          }
+        },
+        {
+          "group": "org.bouncycastle",
+          "module": "bcutil-jdk18on",
+          "version": {
+            "requires": "1.78"
+          }
+        },
+        {
+          "group": "com.vendid",
+          "module": "jp2-android",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "com.google.mlkit",
+          "module": "face-detection",
+          "version": {
+            "requires": "16.1.7"
+          }
+        },
+        {
+          "group": "com.microsoft.onnxruntime",
+          "module": "onnxruntime-android",
+          "version": {
+            "requires": "1.22.0"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.8.2"
+          }
+        },
+        {
+          "group": "org.jmrtd",
+          "module": "jmrtd",
+          "version": {
+            "requires": "0.7.42"
+          }
+        },
+        {
+          "group": "net.sf.scuba",
+          "module": "scuba-sc-android",
+          "version": {
+            "requires": "0.0.24"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "passport-sdk-0.1.0.aar",
+          "url": "passport-sdk-0.1.0.aar",
+          "size": 849679,
+          "sha512": "9f6c21c4730f3a1469133cea9b727cbb432c0fe411472f9dbdc773f6346af78c41cdb5f6ede72a8816e26a843ffc063a71a6051832e935ec51685269a4cfba23",
+          "sha256": "219a48e7693208d98f17829b60e118a50d37694ffe332383423b55ea8f6a2f86",
+          "sha1": "c738a6672bd3ccc0124e1d3fc763a78aa7d780e4",
+          "md5": "611689ada8c2637d9ca3ad54f09738e1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "passport-sdk-0.1.0-sources.jar",
+          "url": "passport-sdk-0.1.0-sources.jar",
+          "size": 100346,
+          "sha512": "c782c36c507a0b3063d07e4a3dbabbdd57e03ea3c938193c2554f4238a5c2b7e02eda5082ef4385d8071ea1ff1017117674e7df5a0799eae3f3550a9459ff758",
+          "sha256": "3995cec51b0a5649a0092a3bfbf7a327069af7f126cf4ba13cb59afc03e8e8c6",
+          "sha1": "af5aa2132892837aa33f9bb7b0f6acd4dcd499ce",
+          "md5": "39339beac2e361b347bd8d9270a0f7aa"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.vendid</groupId>
+  <artifactId>jp2-android</artifactId>
+  <version>1.0.3</version>
+  <packaging>aar</packaging>
+  <name>JP2ForAndroid (VendID build)</name>
+  <description>JPEG2000 decoder (OpenJPEG) built from github.com/ThalesGroup/JP2ForAndroid commit 73fe5e7.</description>
+  <licenses>
+    <license><name>BSD-2-Clause</name><url>https://github.com/ThalesGroup/JP2ForAndroid/blob/master/LICENSE</url></license>
+  </licenses>
+</project>
