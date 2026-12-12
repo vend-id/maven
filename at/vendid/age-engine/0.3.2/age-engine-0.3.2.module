@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "at.vendid",
+    "module": "age-engine",
+    "version": "0.3.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "age-engine-0.3.2.jar",
+          "url": "age-engine-0.3.2.jar",
+          "size": 407292,
+          "sha512": "3f500c1267af2f29966072a783ead0fd3a5751c887a3e1a85d88f404929d399d4126c49ece5439a6f1df20a34990f8e214813372705fb25ab5ae5df746e9a75a",
+          "sha256": "81f9b8332ae76669e4898ac2b3f1c514b4a641955dfdd4bd7738286fc116f3c9",
+          "sha1": "43e3b5b8d86679827ede5346944b13689d2ef519",
+          "md5": "ed3490cfb4e9cbfc72bb0ac202fcc731"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "age-engine-0.3.2.jar",
+          "url": "age-engine-0.3.2.jar",
+          "size": 407292,
+          "sha512": "3f500c1267af2f29966072a783ead0fd3a5751c887a3e1a85d88f404929d399d4126c49ece5439a6f1df20a34990f8e214813372705fb25ab5ae5df746e9a75a",
+          "sha256": "81f9b8332ae76669e4898ac2b3f1c514b4a641955dfdd4bd7738286fc116f3c9",
+          "sha1": "43e3b5b8d86679827ede5346944b13689d2ef519",
+          "md5": "ed3490cfb4e9cbfc72bb0ac202fcc731"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "age-engine-0.3.2-sources.jar",
+          "url": "age-engine-0.3.2-sources.jar",
+          "size": 86061,
+          "sha512": "ab2da48fc10aa45914ad3dbc5e0000fd426b36bbd5aaecb8bae9e97e6ae1ded7461fd322a5be66c49fd03c581cf77a999791a362d49edd8ec548a6da9d7a5dfb",
+          "sha256": "792d86973c3373f990dbb7a2654e92bbbc327f1b22044136f8c759c320099b27",
+          "sha1": "2fbc5acb60ebfca007a7a08cd946d128ee91809f",
+          "md5": "92d36203c6bbd40dd1d9417b871d454a"
+        }
+      ]
+    }
+  ]
+}
